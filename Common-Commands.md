@@ -1,0 +1,28 @@
+- `git status`
+  - show changes
+- `git checkout`
+  - erase all file changes
+- `git town sync`
+  - sync's with repo, pulls changes from repo and pushes committed change up
+- `git commit -m "`**commit message here**`" .`
+  - commits changes
+- `git town hack` **branch_name**
+  - create branch from master
+- `git checkout` **branch_name**
+  - change your local working branch
+- `git branch`
+  - list local branch
+- `git branch --all`
+  - list all branches
+- `git add` **filename**
+  - stages specific modified file
+- `git add .`
+  - stages all files
+- `git town kill` **branch_name**
+  - delete branch locally and on repo
+- `git clone` **repo url location**
+  - clones repo to your local machine
+- `npm install`
+  - install project dependencies
+- `ng serve`
+  - Starts dev server
