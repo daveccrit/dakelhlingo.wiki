@@ -1,1 +1,29 @@
-Welcome to the dakelhlingo wiki!
+
+- Create **dev** folder on **C: drive**
+- Install git from https://git-scm.com/downloads
+  - Configure Username in git: `git config --global user.name "`**Your Name Here**`"`
+  - Configure Email in git: `git config --global user.email` **youremail@example.com**
+  - Configure LF and CR options in git: `git config --global core.autocrlf input`
+- Install node.js from https://nodejs.org/en/
+  - dont change anything in the setup of node js
+- Install 64bit git-town for Windows from http://www.git-town.com/install.html
+  - create new folder in **c:\dev** called **tools**
+  - download git-town amd64 for windows and copy/save to **c:\dev\tools**
+  - rename git-town file to be git-town.exe
+  - go to **system enviroment variables**
+  - go to **path variable**
+  - then hit **edit**
+  - hit **new**
+  - hit **browse**
+  - go to **c drive**
+  - go to **dev**
+  - go to **tools**
+- In Command Prompt:
+  - `cd \`
+  - `cd dev`
+  - open browser and goto https://github.com/daveccrit/dakelhlingo
+  - click **clone or download** button and copy link
+  - `git clone "`**link that was copied**`"`
+  - `npm update`
+  - `npm start`
+- Install VSC (**V**isual **S**tudio **C**ode) from https://code.visualstudio.com/
